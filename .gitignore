@@ -1,0 +1,4 @@
+Sources/MessageGPT/rcGPT.vcf
+build/
+.build/
+bluebubbles-helper-messagepart-guard.patch
